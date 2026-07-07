@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=2EA3F2&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Srivatchan+D;Data+Analyst+%7C+Power+BI+%C2%B7+SQL+%C2%B7+Python;Turning+Raw+Data+into+Business+Decisions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2EA3F2&center=true&vCenter=true&width=800&lines=Hi+there%2C+I'm+Srivatchan+D;Data+Analyst+%7C+Power+BI+%C2%B7+SQL+%C2%B7+Python;Turning+Raw+Data+into+Business+Decisions" alt="Typing SVG" />
 
 </div>
 
@@ -61,10 +61,17 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📚 Currently Focused On
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=srivatchan2004&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+|  |  |
+|---|---|
+| 🔍 **Learning** | Advanced DAX patterns, Python for automated reporting |
+| 🏗️ **Building** | End-to-end analytics case studies across new industries |
+| 🎯 **2026 Goal** | Land a Data Analyst internship / entry-level role |
+| 💬 **Ask me about** | Power BI dashboards, SQL query optimization, RFM analysis |
+
 </div>
 
 ---
